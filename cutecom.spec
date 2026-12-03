@@ -1,5 +1,5 @@
 %define ver 0.20.0
-%define rel 1
+%define rel 2
 
 Name:		cutecom
 Version:	0.22.0
