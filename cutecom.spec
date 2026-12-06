@@ -3,7 +3,7 @@
 
 Name:		cutecom
 Version:	0.22.0
-Release:	%mkrel %rel
+Release:	%{rel}
 URL:		https://cutecom.sourceforge.net/
 Summary:	Graphical serial terminal program
 License:	GPL
